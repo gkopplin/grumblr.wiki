@@ -15,6 +15,15 @@
 |      id       |   integer  | not null, primary key                         |
 |  content      | string     | not null                                      |
 | type          | string     | not null                                      |
-| author_id     | integer    | not null, foreign key (ref users), indexed    |
+| author_id     | integer    | not null, foreign key (Users), indexed        |
+| created_at    | datetime   | not null                                      |
+| updated_at    | datetime   | not null                                      |
+
+## Follows
+| column name   |  data type | details                                       |
+|---------------|------------|-----------------------------------------------|
+|      id       |   integer  | not null, primary key                         |
+|  followed_id  | integer    | not null, foreign key (Users), indexed        |
+|  follower_id  | integer    | not null, foreign key (Users), indexed        |
 | created_at    | datetime   | not null                                      |
 | updated_at    | datetime   | not null                                      |
