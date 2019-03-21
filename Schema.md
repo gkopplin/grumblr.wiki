@@ -1,8 +1,10 @@
 ## Users
-| column name  |  data type | details  |
-|--------------|------------|----------|
-|              |            |          |
-|              |            |          |
-|              |            |          |
-|              |            |          |
-|              |            |          |
+| column name  |  data type | details                  |
+|--------------|------------|--------------------------|
+|      id      |   integer  | not null, primary key    |
+|              |            |                          |
+|              |            |                          |
+|              |            |                          |
+|              |            |                          |
+|              |            |                          |
+|              |            |                          |
