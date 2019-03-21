@@ -27,3 +27,13 @@
 |  follower_id  | integer    | not null, foreign key (Users), indexed        |
 | created_at    | datetime   | not null                                      |
 | updated_at    | datetime   | not null                                      |
+
+
+## Likes
+| column name   |  data type | details                                       |
+|---------------|------------|-----------------------------------------------|
+|      id       |   integer  | not null, primary key                         |
+|  post_id      | integer    | not null, foreign key (Posts), indexed        |
+|  user_id      | integer    | not null, foreign key (Users), indexed        |
+| created_at    | datetime   | not null                                      |
+| updated_at    | datetime   | not null                                      |
