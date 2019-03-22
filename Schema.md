@@ -13,7 +13,7 @@
 | column name   |  data type | details                                       |
 |---------------|------------|-----------------------------------------------|
 |      id       |   integer  | not null, primary key                         |
-|  content      | string     | not null                                      |
+|  content      | text       | not null                                      |
 | type          | string     | not null                                      |
 | author_id     | integer    | not null, foreign key (Users), indexed        |
 | created_at    | datetime   | not null                                      |
@@ -27,7 +27,7 @@
 |  follower_id  | integer    | not null, foreign key (Users), indexed        |
 | created_at    | datetime   | not null                                      |
 | updated_at    | datetime   | not null                                      |
-
+(Combinations of followers and followed_users must be unique)
 
 ## Likes
 | column name   |  data type | details                                       |
