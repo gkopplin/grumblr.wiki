@@ -27,6 +27,7 @@
 |  follower_id  | integer    | not null, foreign key (Users), indexed        |
 | created_at    | datetime   | not null                                      |
 | updated_at    | datetime   | not null                                      |
+
 (Combinations of followers and followed_users must be unique)
 
 ## Likes
