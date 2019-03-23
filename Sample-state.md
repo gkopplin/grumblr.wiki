@@ -1,3 +1,5 @@
+
+```js
 {
 
   entities: {
@@ -45,4 +47,4 @@
     currentUser: 2
   }
 
-}
+}```
