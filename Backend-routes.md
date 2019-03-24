@@ -26,4 +26,7 @@
   * `DELETE api/posts/:id`
     - delete a post
 ### Likes
-  * `POST 
+  * `POST api/posts/:post_id/likes`
+    - like a post
+  * `DELETE api/post/:post_id/likes`
+    - unlike a post
