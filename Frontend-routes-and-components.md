@@ -2,7 +2,7 @@ Component hierarchy:
 * Root
   * App
     * Nav bar
-    (Main component depends on page- see below)
+    * (Main component depends on page- see below)
     * Footer
 
 Components rendered between Nav bar and footer:
