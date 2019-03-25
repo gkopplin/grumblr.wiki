@@ -6,11 +6,11 @@ grumblr is a clone of tumblr. It is a social media application that allows users
 * Log in for existing users
 * Logging in allows users to like and comment on others' posts and to create, edit, and delete their own posts (functionality built out later)
 * Build splash page
-## 3. Posts (3/29/19, 2 days)
-* When logged in, users can create, edit, and delete their own posts
-## 4. Dashboard and Profile (4/1/19, 3 days)
+## 3. Dashboard and Profile (3/30/19, 3 days)
 * When logged in, users' homepage will contain a feed of posts of users they follow
 * Each user will have a profile listing all of their posts
+## 4. Posts (4/1/19, 2 days)
+* When logged in, users can create, edit, and delete their own posts
 ## 5. Follows (4/3/19, 2 days)
 * Users can follow other users
 * Posts from followed users populate the dashboard
