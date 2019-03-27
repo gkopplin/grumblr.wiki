@@ -30,3 +30,6 @@
     - like a post
   * `DELETE api/post/:post_id/likes`
     - unlike a post
+### Follows
+  * `GET api/follows`
+    - return information on followers/following users (filtered by data/params)
