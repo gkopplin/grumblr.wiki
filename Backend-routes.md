@@ -33,3 +33,5 @@
 ### Follows
   * `GET api/follows`
     - return information on followers/following users (filtered by data/params)
+  * `POST api/follows`
+    - follow a user
