@@ -30,7 +30,11 @@
     posts: ["Post cannot be blank"]
   },
   ui: {
-    loading: false
+    modal: {
+      data: {
+      },
+      name: "create"
+    }
   },
   session: {
     currentUser: 2
